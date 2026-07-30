@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2x2 图片拆分</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>AI 四宫格拆分器</h1>
+
+    <p class="subtitle">仅需通过本地上传图片即可稳定拆分</p>
+
+    <label class="upload-area">
+      <span>点击或拖拽图片到此处</span>
+      <input id="fileInput" type="file" accept="image/*" />
+    </label>
+
+    <section class="row">
+      <button id="splitBtn" disabled>开始拆分</button>
+      <button id="clearBtn" disabled>清空</button>
+    </section>
+
+    <p id="status" class="status">等待图片...</p>
+    <p id="ratio" class="muted"></p>
+
+    <section id="result" class="result"></section>
+  </main>
+
+  <template id="tileTemplate">
+    <article class="tile">
+      <img />
+      <button class="download">下载</button>
+    </article>
+  </template>
+
+  <script src="popup.js"></script>
+</body>
+</html>

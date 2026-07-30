@@ -1,0 +1,10 @@
+﻿{
+  "manifest_version": 3,
+  "name": "AI 2x2 Grid Splitter",
+  "version": "1.1.0",
+  "description": "Split 2x2 AI collage images into 4 standalone images while preserving per-panel ratio and resolution.",
+  "action": {
+    "default_title": "Split 2x2 Grid",
+    "default_popup": "popup.html"
+  }
+}

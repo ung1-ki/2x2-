@@ -1,0 +1,108 @@
+﻿:root {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #17212e;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  background: linear-gradient(135deg, #f8fafc, #e8f2ff 65%, #f3ebff);
+}
+
+.card {
+  padding: 12px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.subtitle {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.row {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.upload-area {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  border: 1px dashed #8da8c4;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.58);
+  font-size: 12px;
+}
+
+.upload-area input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+button {
+  border: 0;
+  padding: 9px 10px;
+  border-radius: 8px;
+  background: #1f5dff;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  filter: brightness(1.04);
+}
+
+#result {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.tile {
+  border: 1px dashed #c4cfde;
+  padding: 6px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.7);
+  display: grid;
+  gap: 6px;
+}
+
+.tile img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+  border: 1px solid #dce4ef;
+  background: #fff;
+}
+
+.download {
+  background: #0e8f6f;
+}
+
+.status {
+  margin: 8px 0 2px;
+  min-height: 18px;
+  font-size: 12px;
+}
+
+.muted {
+  margin: 0;
+  font-size: 11px;
+  color: #4a5568;
+}
